@@ -3,3 +3,5 @@ data/processed/*
 !data/**/.keep
 .venv/
 __pycache__/
+
+!data/raw/points.laz
