@@ -1,0 +1,2 @@
+Selected area (X/Y min, max): Xmin=1754000, Xmax=1754250, Ymin=5447500, Ymax=544775 (EPSG:2193)
+Original file name: points.laz
