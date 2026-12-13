@@ -1,2 +1,11 @@
+Dataset: Porirua, Wellington, New Zealand 2023 (NZ23, Porirua)
+Link: https://doi.org/10.5069/G94Q7568
+DOI: https://doi.org/10.5069/G94Q7568
+Citation: Porirua City Council, Toitū Te Whenua Land Information New Zealand (LINZ) (2023). Porirua, Wellington, New Zealand 2023. Collected by Landpro, distributed by OpenTopography and LINZ. Accessed 2026-12-13.
+License: CC BY 4.0
+Point density (dataset): N/A
+CRS: EPSG:2193 (NZTM2000) 
+Unit: metre
+Download date: 2026-12-13
 Selected area (X/Y min, max): Xmin=1754000, Xmax=1754250, Ymin=5447500, Ymax=544775 (EPSG:2193)
 Original file name: points.laz
