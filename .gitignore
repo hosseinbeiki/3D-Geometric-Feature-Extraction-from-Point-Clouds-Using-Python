@@ -1,0 +1,5 @@
+data/raw/*
+data/processed/*
+!data/**/.keep
+.venv/
+__pycache__/
