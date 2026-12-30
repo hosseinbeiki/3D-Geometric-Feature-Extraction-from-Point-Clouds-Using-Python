@@ -1,22 +1,34 @@
-"""All paths and parameters of the project. Change values here, not in other files."""
-from pathlib import Path
+"""All settings of the project. Change values here, not inside the other files.
 
-ROOT = Path(__file__).resolve().parent.parent
-RAW_DIR = ROOT / "data" / "raw"
-OUT_DIR = ROOT / "data" / "processed"
-TABLE_DIR = ROOT / "results" / "tables"
+Lengths written "x s" are multiples of s = median nearest-neighbor distance of the raw cloud.
+"""
+INPUT_FILE = None          # None = Open3D sample "PLYPointCloud"; or e.g. r"data/my_cloud.ply"
+RESULTS_DIR = "results"
 
-# None = Open3D sample (Redwood, RGB-D). Later: RAW_DIR / "lidar.ply"
-DATA_PATH = None
+VOXELS = [1.5, 2, 3, 5, 8]             # x s
+SOR_NB = 20
+SOR_STDS = [1.0, 2.0, 3.0]
+THRESHOLDS = [1, 2, 3, 5, 8]           # x s
+RANSAC_ITER = 1000
+SEEDS = list(range(10))
+NORMAL_RADII = [12, 20, 32]            # x s
+FEATURE_RADII = [12, 20, 32]           # x s
+MAX_NN = 100
+MIN_NN = 20                            # minimum neighbors for normal estimation
+ANGLE_THRESHOLD = 10.0                 # deg, max angle between point normal and plane normal
 
-SEED = 42
+# Fixed values used when ONE parameter is studied and the others must stay constant
+BASE_VOXEL, BASE_STD, BASE_THR = 3, 2.0, 3
+BASE_NORMAL, BASE_FEATURE = 20, 20
 
-# Test values for the Redwood sample only (unit: meter)
-VOXEL_SIZE = 0.02
-NORMAL_RADIUS = 0.10
-NORMAL_MAX_NN = 30
-SOR_NB_NEIGHBORS = 20
-SOR_STD_RATIO = 2.0
-RANSAC_DISTANCE = 0.02
-RANSAC_N = 3
-RANSAC_ITERATIONS = 1000
+# Acceptance limits: agree on them in the group BEFORE looking at the results.
+# They assume the cloud is in meters.
+MAX_P95_ERROR = 0.010      # m, voxel geometric error (95th percentile)
+MAX_SPREAD_DEG = 1.0       # deg, variation of the plane normal over the seeds
+MAX_ANGLE_DEG = 2.0        # deg, mean angle to the reference plane
+MAX_OFFSET = 0.005         # m, plane shift at a fixed reference point
+TOP_N = 5
+
+# Camera used for every image (same view = fair comparison)
+VIEW_FRONT = [0.43, -0.21, -0.88]
+VIEW_UP = [-0.07, -0.98, 0.20]

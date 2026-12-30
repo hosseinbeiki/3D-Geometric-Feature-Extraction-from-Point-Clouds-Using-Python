@@ -1,4 +1,6 @@
 open3d>=0.19
 numpy
+scipy
 pandas
 matplotlib
+openpyxl

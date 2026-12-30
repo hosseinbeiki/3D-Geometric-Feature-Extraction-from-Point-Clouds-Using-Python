@@ -1,0 +1,2 @@
+file,format,sha256,points,has_color,s,size_x,size_y,size_z,min_bound,max_bound,python,open3d
+lidar.ply,.ply,fb1304284b683df8c296a86a44441ce26a1456da9034ab93439c3de49d08ecd5,299993,False,0.13059943301499685,96.07999999984168,96.0789999999106,77.253,[0.959 0.96  0.888],[97.039 97.039 78.141],3.13.18,0.20.0

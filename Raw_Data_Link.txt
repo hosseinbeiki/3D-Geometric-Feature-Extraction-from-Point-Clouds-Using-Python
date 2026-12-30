@@ -9,3 +9,6 @@ Unit: metre
 Download date: 2026-12-13
 Selected area (X/Y min, max): Xmin=1754000, Xmax=1754250, Ymin=5447500, Ymax=5447750 (EPSG:2193)
 Original file name: points.laz
+
+Derived file: lidar.ply (299,993 points), cropped from points.laz
+Local coordinates: x = X - 1754076, y = Y - 5447576, z = Z + 2 (metres)

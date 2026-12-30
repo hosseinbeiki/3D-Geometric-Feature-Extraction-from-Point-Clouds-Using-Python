@@ -1,0 +1,35 @@
+﻿item,value
+file,lidar.ply
+format,.ply
+sha256,fb1304284b683df8c296a86a44441ce26a1456da9034ab93439c3de49d08ecd5
+points,299993
+has_color,False
+s,0.13059943301499685
+size_x,96.07999999984168
+size_y,96.0789999999106
+size_z,77.253
+min_bound,[0.959 0.96  0.888]
+max_bound,[97.039 97.039 78.141]
+python,3.13.18
+open3d,0.20.0
+experiment,V2-S3-T2
+reason_for_choice,Selected due to the lowest offset from the reference plane and the lowest angular spread among the accepted configurations.
+voxel_m,0.2611988660299937
+std_ratio,3.0
+threshold_m,0.10056156342154758
+normal_radius_m,1.5671931961799621
+feature_radius_m,1.5671931961799621
+max_nn,250
+min_nn,20
+angle_threshold_deg,10.0
+seed,7
+voxel_points,171140
+clean_points,170989
+removed,151
+a,0.045540848410957284
+b,0.06643852344974037
+c,0.9967506978817865
+d,-20.703636998548344
+inliers,12637
+outliers,158352
+inlier_ratio,0.07390533893993181
